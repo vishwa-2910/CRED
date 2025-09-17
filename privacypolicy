@@ -1,0 +1,93 @@
+Privacy Policy for CRUD APP
+
+Introduction
+
+Welcome to CRUD APP. Your privacy matters to us. This Privacy Policy explains how we handle the information you create, store, update, and delete in our app. The app’s main purpose is CRUD (Create, Read, Update, Delete) operations, with additional features like user authentication and image uploads.
+
+1. Information We Collect
+
+CRUD Data (Main Content):
+Any text, notes, posts, or records you create, view, update, or delete in the app. This is the core data of the app.
+
+Authentication Data (Secondary):
+Email address, user ID, and optional display name (collected through Firebase Authentication to help you log in securely).
+
+Uploaded Images (Secondary):
+Photos you upload using the image picker (stored in Firebase Storage).
+
+Device & Usage Info:
+Device model, OS version, crash reports, and basic analytics (collected to improve app performance).
+
+Preferences:
+Theme settings (light/dark mode).
+
+
+2. Where Data is Stored
+
+CRUD data is stored securely in Firebase Firestore/Realtime Database.
+
+Authentication data is stored in Firebase Authentication.
+
+Images are stored in Firebase Storage.
+
+Analytics and crash logs may be collected by Firebase Analytics/Crashlytics.
+
+
+3. How We Use Your Data
+
+CRUD Data: To save, display, update, and delete the information you create in the app.
+
+Authentication: To provide secure login and manage your account.
+
+Images: To let you upload and display pictures alongside your CRUD entries.
+
+Analytics: To monitor usage, fix bugs, and improve performance.
+
+Preferences: To personalize your app theme.
+
+
+4. Data Sharing
+
+We do not sell your data.
+
+Data is shared only with Firebase (Google services) to enable app functionality.
+
+Information may be disclosed if required by law.
+
+No external sharing happens unless you choose to share your own content.
+
+
+5. Security
+
+All data is transmitted securely using HTTPS/TLS.
+
+Firebase security rules are applied to protect your CRUD data, authentication, and images.
+
+While we take strong measures, no system is 100% secure.
+
+
+6. Your Rights
+
+Access: You can request access to your stored CRUD data.
+
+Update: You can edit your content and account details.
+
+Delete: You may delete your content and account anytime. Deleted data may remain in backups for a limited period.
+
+Contact us at vishwabala99976@gmail.com for data requests.
+
+
+7. Children’s Privacy
+
+The app is not intended for children under 13. We do not knowingly collect data from children. If found, such data will be deleted.
+
+8. Changes to This Policy
+
+We may update this Privacy Policy from time to time. Updates will appear here with a new effective date.
+
+9. Contact Us
+
+For privacy concerns or data requests, contact:
+
+Email: vishwabala99976@gmail.com
+App Name: CRUD APP
